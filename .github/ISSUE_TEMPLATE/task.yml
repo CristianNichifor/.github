@@ -26,6 +26,11 @@ body:
     id: verification
     attributes:
       label: Verification
-      description: Commands, fixtures and evidence needed; no credentials or personal data.
+      description: Commands, fixtures and evidence needed. Omit credentials and personal data.
     validations:
       required: true
+  - type: textarea
+    id: release_impact
+    attributes:
+      label: Release impact (if applicable)
+      description: Which UI, service, dataset, package or configuration changes? Describe the staging or validation checks and how to undo the change.
